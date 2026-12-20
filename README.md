@@ -8,8 +8,8 @@ Official implementation of **ReTrackIR: Decoupled State Estimation and Verified 
 
 | Download | Contents |
 | --- | --- |
-| [ReTrackIR Test Results (.txt)]() | Per-sequence predictions on Anti-UAV, Anti-UAV410, and CST Anti-UAV |
-| [Trained ReTrackIR Models (.pth.tar)]() | ReTrackIR-256 and ReTrackIR-384 checkpoints fine-tuned on Anti-UAV410 and CST Anti-UAV |
+| [ReTrackIR Test Results (.txt)](https://pan.baidu.com/s/1ukkBPAA3sa6HNCWEIrEW-w?pwd=0711) | Per-sequence predictions on Anti-UAV, Anti-UAV410, and CST Anti-UAV |
+| [Trained ReTrackIR Models (.pth.tar)](https://pan.baidu.com/s/11-D23avtRCpuhiRHCmIi5w?pwd=0711) | ReTrackIR-256 and ReTrackIR-384 checkpoints fine-tuned on Anti-UAV410 and CST Anti-UAV |
 
 ## Installation
 
